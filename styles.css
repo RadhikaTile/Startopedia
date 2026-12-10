@@ -41,7 +41,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: var(--bg-ivory);
+  background-color: #FFF9F2;
   color: var(--text-primary);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -419,8 +419,10 @@ button {
 /* Hero Section */
 .hero {
   padding: 3.5rem 0 4.5rem;
-  background: radial-gradient(circle at 82% 20%, rgba(245, 196, 81, 0.12), transparent 45%),
-              radial-gradient(circle at 12% 75%, rgba(228, 87, 112, 0.08), transparent 45%);
+  background: radial-gradient(circle at 85% 18%, rgba(245, 196, 81, 0.28), transparent 46%),
+              radial-gradient(circle at 10% 72%, rgba(228, 87, 112, 0.16), transparent 46%),
+              radial-gradient(circle at 50% 95%, rgba(75, 139, 245, 0.12), transparent 50%),
+              linear-gradient(180deg, #FFF7EC 0%, #FFFDF9 100%);
 }
 
 .hero-grid {
@@ -570,10 +572,10 @@ button {
   transition: var(--transition);
 }
 
-.pillar-card:nth-child(1) { background: linear-gradient(135deg, #FFFFFF 0%, #FFF5F7 100%); }
-.pillar-card:nth-child(2) { background: linear-gradient(135deg, #FFFFFF 0%, #FFF9EC 100%); }
-.pillar-card:nth-child(3) { background: linear-gradient(135deg, #FFFFFF 0%, #F3F8FF 100%); }
-.pillar-card:nth-child(4) { background: linear-gradient(135deg, #FFFFFF 0%, #F6F4FF 100%); }
+.pillar-card:nth-child(1) { background: linear-gradient(135deg, #FFF5F7 0%, #FFE4EB 100%); border-color: rgba(228, 87, 112, 0.28); }
+.pillar-card:nth-child(2) { background: linear-gradient(135deg, #FFFBF0 0%, #FFF0C7 100%); border-color: rgba(200, 150, 72, 0.32); }
+.pillar-card:nth-child(3) { background: linear-gradient(135deg, #F3F8FF 0%, #DFEEFF 100%); border-color: rgba(75, 139, 245, 0.28); }
+.pillar-card:nth-child(4) { background: linear-gradient(135deg, #F7F5FF 0%, #EAE3FF 100%); border-color: rgba(106, 76, 229, 0.25); }
 
 .pillar-card:hover {
   transform: translateY(-5px);
@@ -618,17 +620,22 @@ section[id] {
 
 .section {
   padding: 5.25rem 0;
+  background: linear-gradient(180deg, #FFFDF8 0%, #FFF7EA 100%);
 }
 
 .section-tinted {
-  background: linear-gradient(180deg, #FBF7F0 0%, #FFF7F4 100%);
+  background: linear-gradient(180deg, #FFF0F4 0%, #FFF6E8 100%);
 }
 
 .section-dark {
-  background: linear-gradient(180deg, #F4F7FC 0%, #F9F6FF 100%);
+  background: linear-gradient(180deg, #EAF3FF 0%, #F2ECFF 100%);
   color: var(--text-primary);
-  border-top: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
+  border-top: 1px solid rgba(75, 139, 245, 0.16);
+  border-bottom: 1px solid rgba(106, 76, 229, 0.16);
+}
+
+#art-classes {
+  background: linear-gradient(180deg, #EDFCF5 0%, #FFF9F2 100%);
 }
 
 .section-header {
@@ -740,15 +747,14 @@ section[id] {
   top: 0.8rem;
   left: 0.8rem;
   z-index: 2;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
+  background: #FFE8A3;
   color: var(--bg-espresso);
-  border: 1px solid rgba(200, 150, 72, 0.4);
+  border: 1px solid rgba(200, 150, 72, 0.55);
   font-size: 0.68rem;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  padding: 0.28rem 0.75rem;
+  padding: 0.28rem 0.78rem;
   border-radius: 999px;
 }
 
@@ -1735,17 +1741,17 @@ section[id] {
   color: var(--accent-gold-hover);
 }
 
-/* Footer (Bright, Airy Luxury Studio Look) */
+/* Footer (Bright, Colourful Pastel Studio Look) */
 .site-footer {
-  background: #F7F5F0;
+  background: linear-gradient(180deg, #EEF4FF 0%, #F7EFFF 100%);
   color: var(--text-primary);
   padding: 3.75rem 0 2rem;
-  border-top: 1px solid var(--border-subtle);
+  border-top: 2px solid rgba(106, 76, 229, 0.16);
 }
 
 .footer-cta-banner {
-  background: var(--bg-white);
-  border: 1px solid rgba(200, 150, 72, 0.35);
+  background: linear-gradient(135deg, #FFF7E6 0%, #FFEBF0 100%);
+  border: 1.5px solid rgba(228, 87, 112, 0.28);
   box-shadow: var(--shadow-soft);
   border-radius: var(--radius-lg);
   padding: 1.85rem 2.25rem;
