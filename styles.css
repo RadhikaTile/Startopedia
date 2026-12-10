@@ -1645,6 +1645,21 @@ section[id] {
   box-shadow: 10px 10px 0 rgba(27, 42, 74, 0.16);
 }
 
+.dummy-photo-frame {
+  width: 220px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 3px solid var(--bg-espresso);
+  box-shadow: 0 6px 0 var(--accent-yellow);
+  margin-bottom: 0.85rem;
+}
+
+.dummy-photo-frame svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .story-card-top {
   display: flex;
   flex-direction: column;
